@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Nossos Serviços - Site Mario</title>
+</head>
+
+<body>
+    <div class="cabecalho">
+        <a href="index.html">
+            <img src="./Img/Logomariocabecalho.png" alt="logo-cabecalho" class="logo-cabecalho" />
+        </a>
+        <a href="index.html">Home</a>
+        <a href="servicos.html">Nossos Servicos</a>
+        <a onclick="mostrarform()">Fale Conosco</a>
+    </div>
+
+    <div class="caixa-principal">
+        <div class="caixa-info-texto">
+            <img src="./Img/Logosupermariobros.png" alt="logo-site-mario" class="logo-mario" />
+
+            <p>
+                Nossos Serviços Hidráulicos
+            </p>
+            <p>
+                Desentupimento de ralos, pias e tubulações, troca de registros e torneiras, correção de vazamentos e manutenção preventiva com agilidade e capricho.
+            </p>
+
+            <button onclick="mostrarform()">Pedir orçamento</button>
+        </div>
+
+        <div class="caixa-imagem-mario-luigi">
+            <img src="./Img/Luigi.png" alt="imagem-luigi" class="imagem-mario-luigi" />
+        </div>
+    </div>
+
+    <div class="caixa-video">
+        <video src="./Img/VID-20261112-WA0031.mp4" autoplay loop muted playsinline></video>
+        <div class="mascara-video"></div>
+    </div>
+
+    <div class="caixa-logo-whatsapp">
+        <a href="https://wa.me/5521968313883?text=Ol%C3%A1%20estou%20interessado%20nos%20seus%20servi%C3%A7os!"
+            target="_blank" class="logo-whatsapp">
+
+            <img src="./Img/Logowhatsapp.png" alt="logo-whatsapp" />
+
+        </a>
+    </div>
+
+    <form 
+    class="formulario"
+    action="https://formcarry.com/s/AfpDDh2KUQD"
+    method="POST"
+    enctype="multipart/form-data">
+
+        <input placeholder="Seu nome" type="text" name="name" />
+        <input placeholder="Seu email" type="email" name="email" />
+        <textarea placeholder="Digite seu problema aqui..." name="problema"></textarea>
+        <button type="submit">PEDIR ORÇAMENTO</button>
+    </form>
+
+    <div class="mascara-formulario" onclick="esconderform()"></div>
+
+</body>
+
+<script src="scripts.js"></script>
+
+</html>
