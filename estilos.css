@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'mukta', sans-serif;
+}
+
+.logo-mario {
+    width: 350px;
+}
+
+button {
+    background-color: #c51111;
+    color: white;
+    width: 200px;
+    height: 50px;
+    border: none;
+    border-radius: 3px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+.imagem-mario-luigi {
+    height: 500px;
+}
+
+.caixa-info-texto {
+    width: 40%;
+}
+
+body {
+    height: 100vh;
+}
+
+.caixa-principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px;
+    height: 100vh;
+}
+
+.caixa-video {
+    position: fixed;
+    top: 0;
+    z-index: -1;
+}
+
+video {
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+.mascara-video {
+    background: linear-gradient(109deg,
+            rgba(10, 12, 16, 0.99) 15%,
+            rgba(10, 12, 16, 0.7) 50%,
+            rgba(10, 12, 16, 0.99) 85%);
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+}
+
+p {
+    color: white;
+    font-size: 20px;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.cabecalho img {
+    width: 70px;
+}
+
+.cabecalho a {
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.cabecalho a:hover {
+    color: #c51111;
+    transition: 0.5s ease-in-out;
+}
+
+.caixa-logo-whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.logo-whatsapp img {
+    width: 60px;
+}
+
+.logo-whatsapp {
+    cursor: pointer;
+}
+
+form {
+    background-color: white;
+    position: fixed;
+    top: 40%;
+    left: -340px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 3px;
+    width: 270px;
+    z-index: 1;
+    transition: 0.5s left ease-in-out;
+}
+
+form input {
+    height: 40px;
+    padding-left: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline-color: #18d80f;
+}
+
+form textarea {
+    padding-left: 5px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    outline-color: #18d80f;
+    height: 150px;
+}
+
+.mascara-formulario {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    background: linear-gradient(109deg,
+            rgba(10, 12, 16, 0.99) 15%,
+            rgba(10, 12, 16, 0.7) 50%,
+            rgba(10, 12, 16, 0.99) 85%);
+    visibility: hidden;
+    transition: 0.5s visibility ease-in-out;
+}
+
+@media (max-width: 1100px) {
+    .logo-mario {
+        display: block;
+        width: 220px;
+        margin-bottom: 15px;
+    }
+
+    .caixa-principal {
+        flex-direction: column;
+        padding: 30px;
+        height: auto;
+    }
+
+    .caixa-info-texto {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .imagem-mario-luigi {
+        height: 180px;
+        margin-top: 20px;
+    }
+
+    .caixa-imagem-mario-luigi {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cabecalho {
+        padding: 10px;
+    }
+
+    .cabecalho a {
+        font-size: 16px;
+    }
+
+    .cabecalho img {
+        width: 40px;
+    }
+}
